@@ -1,0 +1,13 @@
+#Criar um algoritmo que leia uma idade e caso o usuário
+#digite letras, idades negativas e acima de 130
+
+import traceback
+try:
+    idade = int(input("Digite a idade:"))
+    if idade < 0  or idade > 130:
+         raise ValueError("Idade deve ser entre 0 e 130!")
+    print("idade correta!")
+    print("Continuando programa......")
+except ValueError as erro:
+     print("Erro:", erro)
+     #traceback.print_exc()
